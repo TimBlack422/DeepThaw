@@ -13,7 +13,9 @@ Reboot Restore Rx Standard\Reboot Restore Rx Enterprise     0.0.0.0-13.0.0.0
 Rollback Rx Professional                                    0.0.0.0-12.9.0.0    
 Rollback Rx Server                                          0.0.0.0-12.7.0.0    
 
-On Windows 7 64-bit and later systems
+On Windows 7 64-bit and later systems    
+    
+This is a research-oriented project, so the code is a bit messy. However, the code contains comments (in Chinese), so understanding it is not difficult, and its more than 1,400 downloads have already demonstrated the stability of this source code. Still, I will find time later to make it tidier and more engineering-oriented.
 
 ### Legal Disclaimer
 [Legal Disclaimer](LEGAL.md)
